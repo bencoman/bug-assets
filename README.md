@@ -1,5 +1,5 @@
 # bug-assets
 
-Images that go with bug reports and issues in my other projects.
+A place to host publically accessible images to attach screen snips to bug reports.
 
 Filenames are the first 16 hex characters of the file's SHA-256
